@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Layover Legends · Swipe Deck (PWA Prototype)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#020617" />
+  <style>
+    html, body { margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:#020617; color:#f9fafb; }
+    main { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+    .phone {
+      width: 360px;
+      max-width: 100%;
+      border-radius: 32px;
+      background: radial-gradient(circle at top, #1e293b, #020617);
+      padding: 16px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.8);
+      border: 1px solid rgba(148,163,184,0.4);
+      position:relative;
+      overflow:hidden;
+    }
+    .status {
+      display:flex; justify-content:space-between; font-size:11px; color:#9ca3af; margin-bottom:8px;
+    }
+    .pill {
+      font-size:10px; text-transform:uppercase; letter-spacing:0.18em; padding:4px 10px; border-radius:999px;
+      border:1px solid rgba(148,163,184,0.8); display:inline-flex; align-items:center; gap:6px;
+    }
+    .card {
+      margin-top:12px;
+      background:rgba(15,23,42,0.96);
+      border-radius:24px;
+      padding:18px 16px 20px;
+      border:1px solid rgba(148,163,184,0.7);
+      min-height: 210px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      touch-action:pan-y;
+    }
+    .label { font-size:11px; text-transform:uppercase; letter-spacing:0.16em; color:#facc15; }
+    h1 { font-size:18px; margin:6px 0 8px; }
+    p.meta { font-size:11px; color:#9ca3af; margin:0 0 10px; }
+    .chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; }
+    .chip { font-size:10px; padding:3px 8px; border-radius:999px; background:rgba(15,23,42,1); border:1px solid rgba(55,65,81,1); }
+    .cta-row { display:flex; justify-content:space-between; align-items:center; margin-top:12px; }
+    .hint { font-size:11px; color:#9ca3af; }
+    .buttons { display:flex; gap:8px; }
+    button {
+      border-radius:999px; border:none; padding:8px 10px; font-size:11px; cursor:pointer;
+      display:inline-flex; align-items:center; justify-content:center; gap:4px;
+      background:#0f172a; color:#e5e7eb; border:1px solid rgba(148,163,184,0.7);
+    }
+    button.primary { background:linear-gradient(135deg,#facc15,#f97316); color:#111827; border:none; }
+    .toast {
+      position:absolute;
+      left:50%;
+      bottom:18px;
+      transform:translateX(-50%);
+      background:rgba(15,23,42,0.96);
+      border-radius:999px;
+      padding:6px 14px;
+      font-size:11px;
+      color:#e5e7eb;
+      border:1px solid rgba(148,163,184,0.7);
+      opacity:0;
+      transition:opacity 0.2s ease;
+      pointer-events:none;
+    }
+    .toast.visible { opacity:1; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="phone">
+      <div class="status">
+        <span>Layover Legends</span>
+        <span id="counter">Card 1 / ?</span>
+      </div>
+      <div class="pill">
+        <span>✈️</span> <span>Prototype · Swipe Deck</span>
+      </div>
+      <article class="card" id="card">
+        <div>
+          <div class="label" id="deckLabel"></div>
+          <h1 id="question"></h1>
+          <p class="meta" id="description"></p>
+          <div class="chips" id="tags"></div>
+        </div>
+        <div class="cta-row">
+          <div class="hint">Swipe left/right or use buttons.</div>
+          <div class="buttons">
+            <button id="skipBtn">Skip</button>
+            <button class="primary" id="answerBtn">Answer</button>
+          </div>
+        </div>
+      </article>
+      <div class="toast" id="toast">Saved to "My Layover" stack</div>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

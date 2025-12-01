@@ -1,0 +1,52 @@
+[
+  {
+    "deck": "Travel & Reflection",
+    "question": "What\u2019s the layover that changed you the most?",
+    "description": "Share the delay, detour, or reroute that altered your plans or perspective for good.",
+    "tags": [
+      "Perspective Shift",
+      "Story Time",
+      "Solo or Squad"
+    ]
+  },
+  {
+    "deck": "Travel & Reflection",
+    "question": "If tonight was your last layover ever, how would you spend it?",
+    "description": "Paint the scene: who\u2019s with you, what are you sipping, what conversation has to happen?",
+    "tags": [
+      "Gratitude",
+      "Intention",
+      "Bucket List"
+    ]
+  },
+  {
+    "deck": "Relationship Edition",
+    "question": "What\u2019s one thing you wish I knew about how you love?",
+    "description": "No performance, just truth. How do you best receive love and support?",
+    "tags": [
+      "Love Languages",
+      "Vulnerability",
+      "Couples"
+    ]
+  },
+  {
+    "deck": "Sports & Legends",
+    "question": "If your life so far was a season, what sport would it be and what\u2019s your current record?",
+    "description": "Are you in a comeback, a blowout win, a rebuilding year, or a dynasty run?",
+    "tags": [
+      "Sports",
+      "Self-Reflection",
+      "Fun"
+    ]
+  },
+  {
+    "deck": "Money & Moves",
+    "question": "What\u2019s a money lesson you wish every 18\u2011year\u2011old had to learn before graduation?",
+    "description": "Think about the one gem that would\u2019ve saved you stress, debt, or missed opportunities.",
+    "tags": [
+      "Financial Literacy",
+      "Gem Dropping",
+      "Legacy"
+    ]
+  }
+]
